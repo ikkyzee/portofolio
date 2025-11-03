@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="null" language="groovy" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="9aedc3be-6db5-446d-ba5a-cb28cfa2ff0b">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<parameter name="kode" class="java.lang.String"/>
+	<queryString>
+		<![CDATA[select *from barang WHERE Kode_Barang = $P{kode}]]>
+	</queryString>
+	<field name="Kode_Barang" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="Nama_Barang" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="Merk" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="Stock" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="Tanggal" class="java.sql.Date">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="112" splitType="Stretch">
+			<staticText>
+				<reportElement x="3" y="2" width="555" height="22" uuid="a4ba33d6-f4fb-4bd7-a4c2-5520b80ab87c"/>
+				<textElement textAlignment="Center">
+					<font size="16" isBold="true"/>
+				</textElement>
+				<text><![CDATA[YAYASAN PENDIDIKAN ISLAM "DAARUL QALBY"]]></text>
+			</staticText>
+			<image>
+				<reportElement x="468" y="2" width="90" height="105" uuid="4bb62ae4-42f9-420e-8147-445fe7660517"/>
+				<imageExpression><![CDATA["D:\\CHELVIA\\ZELOLE\\Borrow_App-master\\logsmk.jpg"]]></imageExpression>
+			</image>
+			<staticText>
+				<reportElement x="3" y="38" width="555" height="31" uuid="e60b6d93-815e-4c0d-b902-59de265cc901"/>
+				<textElement textAlignment="Center">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[TERAKREDITASI A
+NSS : 0206170002    NPSN : 20271839]]></text>
+			</staticText>
+			<image>
+				<reportElement x="3" y="2" width="81" height="91" uuid="23ad4e05-f99f-4ed8-a587-d6868915a3c6"/>
+				<imageExpression><![CDATA["D:\\CHELVIA\\ZELOLE\\Borrow_App-master\\log1.jpg"]]></imageExpression>
+			</image>
+			<staticText>
+				<reportElement x="13" y="17" width="555" height="31" forecolor="#FF0000" uuid="91e72249-99b7-4ea5-95b0-f9d1f7fb77b1"/>
+				<textElement textAlignment="Center">
+					<font size="22" isBold="true"/>
+				</textElement>
+				<text><![CDATA[SMK PERINTIS]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="3" y="69" width="555" height="12" forecolor="#FF0000" uuid="f1d22958-0be1-4898-ba2a-0f8c028337e6"/>
+				<textElement textAlignment="Center">
+					<font size="7" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Teknik Kendaraan Ringan Otomotif - Teknik Komputer dan Jaringan - Akuntansi dan Keuangan Lembaga]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="3" y="81" width="555" height="25" uuid="d3a3a4a9-8dd9-4c0b-889a-6afe89c31b4c"/>
+				<textElement textAlignment="Center">
+					<font size="7" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Jalan Terusan Katapang - Andir Sukaluyu (Sompok) No.23 Rt.02 Rw.10 DesaBojongkunci
+Kec.Pameungpeuk 40376 tlp.022-58998492 Email : esmkaperintiskabbandung@gmail.com Kab.Bandung Provinsi Jawa Barat]]></text>
+			</staticText>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="47" splitType="Stretch">
+			<staticText>
+				<reportElement x="3" y="2" width="555" height="32" uuid="62b3e04b-fcf0-4187-8a70-90614d99899f"/>
+				<textElement textAlignment="Center">
+					<font size="24" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Data Barang]]></text>
+			</staticText>
+		</band>
+	</pageHeader>
+	<columnHeader>
+		<band height="61" splitType="Stretch">
+			<staticText>
+				<reportElement x="20" y="25" width="555" height="31" forecolor="#FF0000" uuid="fb55686e-8c0e-4ec9-8d6c-d397a6f8ef52"/>
+				<textElement textAlignment="Center">
+					<font size="22" isBold="true"/>
+				</textElement>
+				<text><![CDATA[SMK PERINTIS]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="0" y="0" width="111" height="20" uuid="a1436152-0df7-44e8-9216-f3ea8827be1d"/>
+				<textElement textAlignment="Center">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Kode_Barang]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="111" y="0" width="111" height="20" uuid="6d69fd5c-70bc-470f-8bd7-cc1bd5db3a25"/>
+				<textElement textAlignment="Center">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Nama_Barang]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="222" y="0" width="111" height="20" uuid="d991676d-4254-48fa-8813-62ace4398458"/>
+				<textElement textAlignment="Center">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Merk]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="333" y="0" width="111" height="20" uuid="9e5faa48-4056-4d7b-8176-9bb130a9f130"/>
+				<textElement textAlignment="Center">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Stock]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="444" y="0" width="111" height="20" uuid="e1c27451-876b-4cc4-8ed9-94c2888c1fa3"/>
+				<textElement textAlignment="Center">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Tanggal]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="125" splitType="Stretch">
+			<textField>
+				<reportElement x="0" y="0" width="111" height="20" uuid="a0d5185f-b6b1-467a-9f23-004d2820a416"/>
+				<textElement textAlignment="Center">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{Kode_Barang}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="111" y="0" width="111" height="20" uuid="7188d2b2-46b6-4fa5-888e-26636e1b1c59"/>
+				<textElement textAlignment="Center">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{Nama_Barang}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="222" y="0" width="111" height="20" uuid="8934013f-85e0-4565-a7c4-0d2fa6afaac4"/>
+				<textElement textAlignment="Center">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{Merk}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="333" y="0" width="111" height="20" uuid="9ccd031d-d358-4841-82d2-48d376772a38"/>
+				<textElement textAlignment="Center">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{Stock}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="444" y="0" width="111" height="20" uuid="bb5bbbb7-3187-4a16-99b4-1201e179a2b8"/>
+				<textElement textAlignment="Center">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{Tanggal}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="42" splitType="Stretch"/>
+	</summary>
+</jasperReport>

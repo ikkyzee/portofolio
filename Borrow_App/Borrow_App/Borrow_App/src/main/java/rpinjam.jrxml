@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="null" language="groovy" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="0d6d1025-9b4a-495b-b67d-c6a4c7852d23">
+	<property name="ireport.zoom" value="0.9090909090909097"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<parameter name="NIS" class="java.lang.String"/>
+	<queryString>
+		<![CDATA[SELECT  *FROM Peminjaman WHERE NIS = $P{NIS}]]>
+	</queryString>
+	<field name="NIS" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="Kode_Barang" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="Jumlah_Pinjam" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="Status" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="Tanggal" class="java.sql.Date">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="107" splitType="Stretch">
+			<staticText>
+				<reportElement x="-8" y="0" width="555" height="22" uuid="0528ce17-d9b3-4cc6-bc4a-868449133c3d"/>
+				<textElement textAlignment="Center">
+					<font size="16" isBold="true"/>
+				</textElement>
+				<text><![CDATA[YAYASAN PENDIDIKAN ISLAM "DAARUL QALBY"]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="-8" y="16" width="555" height="31" forecolor="#FF0000" uuid="e0502918-e75b-4abf-96a6-44156b1ff6f6"/>
+				<textElement textAlignment="Center">
+					<font size="22" isBold="true"/>
+				</textElement>
+				<text><![CDATA[SMK PERINTIS]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="-8" y="37" width="555" height="31" uuid="a64ef5a8-4bf7-4571-ad52-19e4ff240407"/>
+				<textElement textAlignment="Center">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[TERAKREDITASI A
+NSS : 0206170002    NPSN : 20271839]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="-8" y="80" width="555" height="25" uuid="4aacd8b7-e730-4da1-b80c-56f1052f74fe"/>
+				<textElement textAlignment="Center">
+					<font size="7" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Jalan Terusan Katapang - Andir Sukaluyu (Sompok) No.23 Rt.02 Rw.10 DesaBojongkunci
+Kec.Pameungpeuk 40376 tlp.022-58998492 Email : esmkaperintiskabbandung@gmail.com Kab.Bandung Provinsi Jawa Barat]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="-8" y="68" width="555" height="12" forecolor="#FF0000" uuid="50d4c5cf-7dda-4f10-808b-4c16615709b6"/>
+				<textElement textAlignment="Center">
+					<font size="7" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Teknik Kendaraan Ringan Otomotif - Teknik Komputer dan Jaringan - Akuntansi dan Keuangan Lembaga]]></text>
+			</staticText>
+			<image>
+				<reportElement x="0" y="0" width="81" height="91" uuid="ddcdd28d-0007-430f-ad63-404f9acde4e5"/>
+				<imageExpression><![CDATA["D:\\CHELVIA\\ZELOLE\\Borrow_App-master\\log1.jpg"]]></imageExpression>
+			</image>
+			<image>
+				<reportElement x="465" y="0" width="90" height="105" uuid="46913155-6d31-4684-b96a-2dcdd8b5c671"/>
+				<imageExpression><![CDATA["D:\\CHELVIA\\ZELOLE\\Borrow_App-master\\logsmk.jpg"]]></imageExpression>
+			</image>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="50" splitType="Stretch">
+			<staticText>
+				<reportElement x="0" y="11" width="555" height="32" uuid="d8ea3f0b-d64e-44d5-839c-ebfd1e12ee80"/>
+				<textElement textAlignment="Center">
+					<font size="24" isBold="true"/>
+				</textElement>
+				<text><![CDATA[LAPORAN PEMINJAMAN]]></text>
+			</staticText>
+		</band>
+	</pageHeader>
+	<columnHeader>
+		<band height="61" splitType="Stretch">
+			<staticText>
+				<reportElement x="0" y="0" width="111" height="20" uuid="30fc2414-3bc2-4352-b82f-09b5a2e2fcef"/>
+				<textElement textAlignment="Center">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[NIS]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="111" y="0" width="111" height="20" uuid="4fabf73a-fd6a-48ea-abf3-7249e04f68d8"/>
+				<textElement textAlignment="Center">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Kode_Barang]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="222" y="0" width="111" height="20" uuid="c967ebd6-031e-4d99-9718-7539f35584d0"/>
+				<textElement textAlignment="Center">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Jumlah_Pinjam]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="333" y="0" width="111" height="20" uuid="123585fb-e2b0-4c56-b976-ebf0132795f0"/>
+				<textElement textAlignment="Center">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Status]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="444" y="0" width="111" height="20" uuid="bf8ca835-4a24-4d09-8058-d3acbfbc837f"/>
+				<textElement textAlignment="Center">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Tanggal]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="125" splitType="Stretch">
+			<textField>
+				<reportElement x="0" y="0" width="111" height="20" uuid="88d5ac46-139e-4206-901e-7b5a0dceff0c"/>
+				<textElement textAlignment="Center">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{NIS}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="111" y="0" width="111" height="20" uuid="43eb1678-b641-4649-a38a-70ce4d44a2dc"/>
+				<textElement textAlignment="Center">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{Kode_Barang}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="222" y="0" width="111" height="20" uuid="36dc8f94-5027-4d22-ab54-9e32a562f284"/>
+				<textElement textAlignment="Center">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{Jumlah_Pinjam}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="333" y="0" width="111" height="20" uuid="a13ddd05-df45-4698-a0bd-0affd6945804"/>
+				<textElement textAlignment="Center">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{Status}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="444" y="0" width="111" height="20" uuid="6d84cb98-3ac2-4b58-baea-e5230281c9c1"/>
+				<textElement textAlignment="Center">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{Tanggal}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="42" splitType="Stretch"/>
+	</summary>
+</jasperReport>

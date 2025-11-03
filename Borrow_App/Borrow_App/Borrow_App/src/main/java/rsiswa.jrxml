@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="null" language="groovy" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="4205b80a-7dfd-486f-913b-18b8855aa1ad">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<parameter name="NIS" class="java.lang.String"/>
+	<queryString>
+		<![CDATA[select *from data_siswa WHERE NIS = $P{NIS}]]>
+	</queryString>
+	<field name="NIS" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="Nama" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="Kelas" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="110" splitType="Stretch">
+			<image>
+				<reportElement x="0" y="0" width="81" height="91" uuid="522db161-54ba-4e6e-85e2-afda6306e499"/>
+				<imageExpression><![CDATA["D:\\CHELVIA\\ZELOLE\\Borrow_App-master\\log1.jpg"]]></imageExpression>
+			</image>
+			<image>
+				<reportElement x="465" y="0" width="90" height="105" uuid="4f446085-6804-4000-a088-cd1cc3bdfdb6"/>
+				<imageExpression><![CDATA["D:\\CHELVIA\\ZELOLE\\Borrow_App-master\\logsmk.jpg"]]></imageExpression>
+			</image>
+			<staticText>
+				<reportElement x="0" y="36" width="555" height="31" uuid="a37c7058-fa95-4839-8cf4-030eadfe3929"/>
+				<textElement textAlignment="Center">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[TERAKREDITASI A
+NSS : 0206170002    NPSN : 20271839]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="10" y="15" width="555" height="31" forecolor="#FF0000" uuid="edfc15a1-d433-4f3a-8851-a37b8db014f2"/>
+				<textElement textAlignment="Center">
+					<font size="22" isBold="true"/>
+				</textElement>
+				<text><![CDATA[SMK PERINTIS]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="0" y="67" width="555" height="12" forecolor="#FF0000" uuid="05173e5f-2eba-4ce4-b7eb-5b01b6fa3eb4"/>
+				<textElement textAlignment="Center">
+					<font size="7" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Teknik Kendaraan Ringan Otomotif - Teknik Komputer dan Jaringan - Akuntansi dan Keuangan Lembaga]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="0" y="0" width="555" height="22" uuid="13075670-9de2-4710-ba33-3623acc08352"/>
+				<textElement textAlignment="Center">
+					<font size="16" isBold="true"/>
+				</textElement>
+				<text><![CDATA[YAYASAN PENDIDIKAN ISLAM "DAARUL QALBY"]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="0" y="80" width="555" height="25" uuid="c670398d-6b7c-4a29-9afb-d945cc982ace"/>
+				<textElement textAlignment="Center">
+					<font size="7" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Jalan Terusan Katapang - Andir Sukaluyu (Sompok) No.23 Rt.02 Rw.10 DesaBojongkunci
+Kec.Pameungpeuk 40376 tlp.022-58998492 Email : esmkaperintiskabbandung@gmail.com Kab.Bandung Provinsi Jawa Barat]]></text>
+			</staticText>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="35" splitType="Stretch">
+			<staticText>
+				<reportElement x="0" y="3" width="555" height="32" uuid="ba629fe3-b950-4faa-a657-622fbf5f8613"/>
+				<textElement textAlignment="Center">
+					<font size="24" isBold="true"/>
+				</textElement>
+				<text><![CDATA[DATA SISWA]]></text>
+			</staticText>
+		</band>
+	</pageHeader>
+	<columnHeader>
+		<band height="61" splitType="Stretch">
+			<staticText>
+				<reportElement x="0" y="0" width="185" height="20" uuid="7200a16e-4e23-4126-8bcc-6e8b00ecb9ba"/>
+				<text><![CDATA[NIS]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="185" y="0" width="185" height="20" uuid="e56356da-5934-459a-b120-59fbab151897"/>
+				<text><![CDATA[Nama]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="370" y="0" width="185" height="20" uuid="c5d6c24e-81b4-4a41-9f4a-013b3577e98a"/>
+				<text><![CDATA[Kelas]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="125" splitType="Stretch">
+			<textField>
+				<reportElement x="0" y="0" width="185" height="20" uuid="57d6b198-18af-42f9-862d-728f15493f0a"/>
+				<textFieldExpression><![CDATA[$F{NIS}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="185" y="0" width="185" height="20" uuid="f8c8e7b0-d4bb-4204-a24f-923f0354f1c0"/>
+				<textFieldExpression><![CDATA[$F{Nama}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="370" y="0" width="185" height="20" uuid="f60e5c68-8ec3-4941-8d69-6b6aad4b1593"/>
+				<textFieldExpression><![CDATA[$F{Kelas}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="42" splitType="Stretch"/>
+	</summary>
+</jasperReport>
