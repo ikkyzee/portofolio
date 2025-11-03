@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Item baru untuk Beranda -->
+    <item
+        android:id="@+id/nav_beranda"
+        android:icon="@drawable/baseline_home_24"
+        android:title="Beranda"/>
+
+    <item
+        android:id="@+id/nav_makanan"
+        android:icon="@drawable/baseline_food_bank_24"
+        android:title="Makanan"/>
+
+    <item
+        android:id="@+id/nav_minuman"
+        android:icon="@drawable/baseline_coffee_24"
+        android:title="Minuman"/>
+
+    <item
+        android:id="@+id/nav_informasi"
+        android:icon="@drawable/baseline_fmd_bad_24"
+        android:title="Informasi"/>
+
+    <item
+        android:id="@+id/nav_aboutus"
+        android:icon="@drawable/baseline_diversity_3_24"
+        android:title="About Us" />
+
+</menu>

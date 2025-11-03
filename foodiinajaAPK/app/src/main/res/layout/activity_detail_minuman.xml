@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ConstraintLayout digunakan sebagai layout utama. Layout ini sangat fleksibel
+    dan direkomendasikan untuk membuat UI yang kompleks dan responsif.
+-->
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- ImageView ini berfungsi sebagai lapisan latar belakang gradien yang mengisi seluruh layar. -->
+    <ImageView
+        android:id="@+id/bg_gradient"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/bg_gradient"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!--
+        CardView pertama digunakan untuk membungkus gambar minuman, memberikan efek kartu
+        dengan sudut membulat dan bayangan.
+    -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardImage"
+        android:layout_width="0dp"
+        android:layout_height="270dp"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="8dp"
+        app:cardBackgroundColor="@android:color/white"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_margin="15dp"
+        android:layout_marginTop="25dp">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="0dp">
+
+            <!-- ImageView untuk menampilkan gambar detail minuman. -->
+            <ImageView
+                android:id="@+id/imgDetailMinuman"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:adjustViewBounds="true"
+                android:scaleType="centerCrop"
+                android:src="@drawable/airputih" />
+
+        </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!--
+        CardView kedua digunakan untuk membungkus semua informasi teks tentang minuman,
+        ditempatkan di bawah CardView gambar.
+    -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardInfo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        app:cardCornerRadius="20dp"
+        app:cardElevation="8dp"
+        app:cardBackgroundColor="#FFFFFF"
+        app:layout_constraintTop_toBottomOf="@id/cardImage"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <!-- LinearLayout vertikal untuk menyusun elemen teks dari atas ke bawah. -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!--
+                RelativeLayout untuk menampung nama minuman dan tombol favorit
+                agar bisa diletakkan di sisi kiri dan kanan secara sejajar.
+            -->
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <!-- TextView untuk menampilkan nama minuman. -->
+                <TextView
+                    android:id="@+id/tvNamaMinuman"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Air Putih"
+                    android:textSize="20sp"
+                    android:fontFamily="@font/poppins_extrabold"
+                    android:textStyle="bold"
+                    android:textColor="#333"
+                    android:layout_alignParentStart="true"
+                    android:layout_centerVertical="true" />
+
+                <!-- Tombol (ImageView) untuk menandai item sebagai favorit. -->
+                <ImageView
+                    android:id="@+id/btnFavorite"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:src="@drawable/favorite1"
+                    android:contentDescription="Favorite"
+                    android:tint="#FF4081"
+                    android:padding="2dp"
+                    tools:ignore="UseAppTint" />
+            </RelativeLayout>
+
+            <!-- TextView untuk menampilkan rating produk. -->
+            <TextView
+                android:id="@+id/tvRating"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="⭐⭐⭐⭐ (4.0)"
+                android:textSize="16sp"
+                android:layout_marginTop="6dp"
+                android:layout_marginBottom="15dp"
+                android:textColor="#FFA000" />
+
+            <!-- TextView untuk menampilkan deskripsi lengkap dari minuman. -->
+            <TextView
+                android:id="@+id/tvDeskripsiMinuman"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="16sp"
+                android:fontFamily="@font/poppins_medium"
+                android:justificationMode="inter_word"
+                android:textColor="#555"
+                android:lineSpacingExtra="6dp" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

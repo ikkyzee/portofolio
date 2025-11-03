@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    CardView digunakan sebagai layout utama untuk setiap item, memberikan efek kartu.
+    Atribut foreground dan clickable membuatnya memberikan feedback visual saat disentuh.
+-->
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginVertical="8dp"
+    android:layout_marginHorizontal="8dp"
+    android:elevation="6dp"
+    android:foreground="?android:attr/selectableItemBackground"
+    android:clickable="true"
+    android:background="@drawable/item_background"
+    android:padding="12dp">
+
+    <!--
+        LinearLayout horizontal untuk menampung elemen agar tersusun dari kiri ke kanan
+        (gambar di kiri, blok teks di kanan).
+    -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="8dp"
+        tools:ignore="ExtraText">
+
+        <!-- ImageView untuk menampilkan gambar menu. -->
+        <ImageView
+            android:id="@+id/imgMenu"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/ic_launcher_foreground"
+            android:layout_marginEnd="12dp"
+            android:contentDescription="Gambar Menu" />
+
+        <!--
+            LinearLayout vertikal untuk menampung semua elemen teks (nama dan harga)
+            agar tersusun dari atas ke bawah.
+        -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <!-- TextView untuk menampilkan nama menu. -->
+            <TextView
+                android:id="@+id/tvNama"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Nama Menu"
+                android:fontFamily="@font/poppins_extrabold"
+                android:textSize="18sp" />
+
+            <!-- TextView untuk menampilkan harga reguler. -->
+            <TextView
+                android:id="@+id/tvReguler"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Harga Reguler"
+                android:fontFamily="@font/poppins_medium" />
+
+            <!-- TextView untuk menampilkan harga spesial. -->
+            <TextView
+                android:id="@+id/tvSpecial"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Harga Spesial"
+                android:fontFamily="@font/poppins_medium" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

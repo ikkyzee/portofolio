@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    CardView adalah layout utama yang memberikan tampilan seperti kartu
+    dengan sudut membulat (cardCornerRadius) dan efek bayangan (cardElevation).
+    Layout ini digunakan untuk setiap item di daftar rekomendasi horizontal di Beranda.
+-->
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="140dp"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="4dp">
+
+    <!-- LinearLayout vertikal untuk menyusun gambar dan teks dari atas ke bawah. -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="8dp">
+
+        <!-- ImageView untuk menampilkan gambar makanan atau minuman. -->
+        <ImageView
+            android:id="@+id/img_rekomendasi"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:scaleType="centerCrop"
+            tools:src="@drawable/mieayam"
+            android:contentDescription="Gambar Rekomendasi" />
+
+        <!-- TextView untuk menampilkan nama makanan atau minuman. -->
+        <TextView
+            android:id="@+id/tv_nama_rekomendasi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black"
+            android:fontFamily="@font/poppins_medium"
+            tools:text="Mie Ayam" />
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

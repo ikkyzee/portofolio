@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Memberikan warna latar semi-transparan. Anda bisa mengubah #40FFFFFF. -->
+    <!-- #40 adalah tingkat transparansi (alpha), FFFFFF adalah warna putih. -->
+    <solid android:color="#40FFFFFF" />
+
+    <!-- Membuat sudutnya menjadi membulat. -->
+    <corners android:radius="24dp" />
+
+</shape>

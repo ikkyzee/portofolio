@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    LinearLayout vertikal digunakan sebagai layout utama untuk menampung semua elemen
+    agar tersusun dari atas ke bawah.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@drawable/bg_gradient"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- TextView untuk menampilkan logo atau nama aplikasi di bagian atas. -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="FOOD'IN aja."
+        android:textStyle="bold"
+        android:textSize="24sp"
+        android:textColor="#FFFFFF"
+        android:fontFamily="@font/poppins_bolditalic"
+        android:layout_gravity="end"
+        android:layout_marginTop="25dp"
+        android:layout_marginBottom="25dp" />
+
+    <!-- TextView untuk menampilkan judul halaman "Informasi". -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Informasi"
+        android:textStyle="bold"
+        android:textSize="30sp"
+        android:textColor="#FFFFFF"
+        android:fontFamily="@font/poppins_extrabold"
+        android:layout_marginTop="0dp"
+        android:layout_marginBottom="0dp"/>
+
+    <!--
+        Spinner berfungsi sebagai menu dropdown yang memungkinkan pengguna
+        memilih kategori (misalnya, Makanan atau Minuman).
+    -->
+    <Spinner
+        android:id="@+id/spinnerKategori"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#FFFFFF"
+        android:paddingHorizontal="8dp"
+        android:paddingVertical="5dp"
+        android:popupBackground="#FFFFFF"
+        tools:ignore="TouchTargetSizeCheck" />
+
+    <!--
+        RecyclerView digunakan untuk menampilkan daftar item (menu dan harga)
+        berdasarkan kategori yang dipilih di Spinner.
+    -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerMenu"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="16dp"
+        tools:ignore="SpeakableTextPresentCheck" />
+</LinearLayout>

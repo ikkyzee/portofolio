@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    CoordinatorLayout adalah layout utama yang canggih, ideal untuk
+    mengoordinasikan interaksi antar komponen UI, seperti toolbar yang bisa
+    menghilang saat di-scroll.
+    fitsSystemWindows="true" memastikan layout tidak tumpang tindih dengan status bar.
+-->
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient"
+    android:fitsSystemWindows="true">
+
+    <!--
+        NestedScrollView memungkinkan seluruh konten di dalamnya untuk di-scroll,
+        berguna jika informasi deskripsi sangat panjang.
+    -->
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false">
+
+        <!--
+            ConstraintLayout digunakan untuk menata letak gambar dan blok informasi
+            secara presisi dan responsif.
+        -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingBottom="24dp">
+
+            <!-- ImageView untuk menampilkan gambar utama makanan di bagian atas. -->
+            <ImageView
+                android:id="@+id/imgDetailMakanan"
+                android:layout_width="0dp"
+                android:layout_height="320dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/mieayam"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <!--
+                LinearLayout ini membungkus semua informasi teks. Ditempatkan sedikit
+                tumpang tindih di atas gambar untuk efek visual yang menarik.
+            -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="24dp"
+                android:background="@drawable/detail_info_background"
+                android:layout_marginTop="-32dp"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/imgDetailMakanan">
+
+                <!-- TextView untuk menampilkan nama makanan. -->
+                <TextView
+                    android:id="@+id/tvNamaMakanan"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/poppins_extrabold"
+                    android:text="Mie Ayam Spesial"
+                    android:textColor="#333"
+                    android:textSize="24sp"
+                    android:textStyle="bold" />
+
+                <!-- TextView untuk menampilkan harga makanan. -->
+                <TextView
+                    android:id="@+id/tvHargaMakanan"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:fontFamily="@font/poppins_medium"
+                    android:text="Rp 20.000"
+                    android:textColor="@color/purple_500"
+                    android:textSize="20sp" />
+
+                <!-- TextView untuk menampilkan rating produk. -->
+                <TextView
+                    android:id="@+id/tvRating"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:drawableStart="@drawable/baseline_star_24"
+                    android:drawablePadding="6dp"
+                    android:gravity="center_vertical"
+                    android:text="4.5 (200+ ulasan)"
+                    android:textColor="#FFA000"
+                    android:textSize="14sp"
+                    app:drawableTint="#FFA000" />
+
+                <!-- View ini berfungsi sebagai garis pemisah horizontal untuk estetika. -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="16dp"
+                    android:layout_marginBottom="16dp"
+                    android:background="#E0E0E0" />
+
+                <!-- Judul untuk bagian deskripsi. -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Deskripsi"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@android:color/black"
+                    android:layout_marginBottom="8dp"/>
+
+                <!-- TextView untuk menampilkan deskripsi lengkap dari makanan. -->
+                <TextView
+                    android:id="@+id/tvDeskripsiMakanan"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/poppins_medium"
+                    android:justificationMode="inter_word"
+                    android:lineSpacingExtra="6dp"
+                    android:text="Mie ayam lezat dengan topping ayam yang melimpah, disajikan dengan kuah kaldu gurih dan bakso sapi pilihan. Pilihan sempurna untuk makan siang Anda."
+                    android:textColor="#555"
+                    android:textSize="15sp" />
+
+            </LinearLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+    <!--
+        ImageButton yang berfungsi sebagai tombol kembali. Ditempatkan di atas
+        semua konten lain karena berada langsung di dalam CoordinatorLayout.
+    -->
+    <ImageButton
+        android:id="@+id/btnKembali"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_margin="16dp"
+        android:background="@drawable/back_button_background"
+        android:elevation="4dp"
+        android:src="@drawable/baseline_arrow_back_24"
+        app:tint="@android:color/white"
+        tools:ignore="SpeakableTextPresentCheck,TouchTargetSizeCheck" />
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

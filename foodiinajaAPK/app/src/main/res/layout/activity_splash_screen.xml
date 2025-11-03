@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    RelativeLayout adalah layout utama yang menempatkan elemen-elemen di dalamnya.
+    Atribut gravity="center" akan memposisikan semua elemen di tengah-tengah layout ini.
+-->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient"
+    android:gravity="center">
+
+    <!--
+        ImageView digunakan untuk menampilkan sebuah gambar.
+        Dalam kasus ini, ini adalah gambar logo atau ilustrasi untuk splash screen.
+    -->
+    <ImageView
+        android:id="@+id/imageView2"
+        android:layout_width="284dp"
+        android:layout_height="317dp"
+        app:srcCompat="@drawable/food1" />
+</RelativeLayout>

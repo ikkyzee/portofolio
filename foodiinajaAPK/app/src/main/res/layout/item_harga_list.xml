@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    CardView adalah layout utama yang memberikan tampilan seperti kartu
+    dengan sudut membulat dan efek bayangan. Ini digunakan untuk setiap item
+    dalam daftar harga di halaman Informasi.
+-->
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="16dp"
+    android:layout_marginEnd="16dp"
+    android:layout_marginTop="8dp"
+    android:layout_marginBottom="8dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="4dp">
+
+    <!--
+        RelativeLayout digunakan untuk menempatkan elemen secara fleksibel.
+        Di sini, ia menempatkan blok nama/rating di kiri dan blok harga di kanan.
+    -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!--
+            LinearLayout vertikal untuk menampung nama item dan ratingnya
+            agar tersusun dari atas ke bawah.
+        -->
+        <LinearLayout
+            android:id="@+id/layout_nama"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true"
+            android:layout_toStartOf="@id/layout_harga">
+
+            <!-- TextView untuk menampilkan nama item. -->
+            <TextView
+                android:id="@+id/tv_nama_item_harga"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@android:color/black"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                tools:text="Mie Ayam" />
+
+            <!-- TextView baru untuk menampilkan rating produk. -->
+            <TextView
+                android:id="@+id/tv_item_rating"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:drawableStart="@drawable/baseline_star_24"
+                android:drawablePadding="4dp"
+                android:gravity="center_vertical"
+                android:textColor="#FFA000"
+                android:textSize="14sp"
+                app:drawableTint="#FFA000"
+                tools:text="4.5" />
+
+        </LinearLayout>
+
+        <!--
+            LinearLayout vertikal untuk menampung harga reguler dan spesial
+            agar tersusun dari atas ke bawah.
+        -->
+        <LinearLayout
+            android:id="@+id/layout_harga"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:gravity="end"
+            android:orientation="vertical">
+
+            <!-- TextView untuk menampilkan harga reguler. -->
+            <TextView
+                android:id="@+id/tv_harga_reguler"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="#616161"
+                android:textSize="14sp"
+                tools:text="Reguler: Rp 15.000" />
+
+            <!-- TextView untuk menampilkan harga spesial. -->
+            <TextView
+                android:id="@+id/tv_harga_spesial"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/purple_500"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                tools:text="Spesial: Rp 20.000" />
+        </LinearLayout>
+
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>

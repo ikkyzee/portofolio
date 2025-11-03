@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    RelativeLayout digunakan sebagai layout utama, memungkinkan penempatan elemen
+    secara fleksibel, seperti menempatkan elemen di tengah atau di sudut layar.
+-->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!--
+        View ini berfungsi sebagai lapisan latar belakang gradien yang mengisi
+        seluruh layar.
+    -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_gradient" />
+
+    <!--
+        ImageView ini digunakan sebagai elemen dekoratif (lingkaran) di sudut kanan atas
+        untuk mempercantik tampilan. Alpha diatur agar semi-transparan.
+    -->
+    <ImageView
+        android:layout_width="220dp"
+        android:layout_height="220dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="-60dp"
+        android:layout_marginEnd="-60dp"
+        android:alpha="0.08"
+        android:scaleType="centerCrop" />
+
+    <!-- ImageView utama untuk menampilkan logo atau gambar ilustrasi di tengah layar. -->
+    <ImageView
+        android:id="@+id/imgHome"
+        android:layout_width="265dp"
+        android:layout_height="260dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="100dp"
+        android:contentDescription="Logo"
+        android:src="@drawable/food2" />
+
+    <!-- TextView untuk menampilkan judul atau slogan utama aplikasi. -->
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="342dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/imgHome"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="24dp"
+        android:fontFamily="@font/poppins_extrabold"
+        android:text="Enjoy Your Food and Drink"
+        android:gravity="center"
+        android:textColor="#FFFFFF"
+        android:textSize="30sp"
+        android:textStyle="bold" />
+
+    <!--
+        Button utama yang berfungsi sebagai tombol "call-to-action",
+        mengajak pengguna untuk memulai menggunakan aplikasi.
+    -->
+    <Button
+        android:id="@+id/btnGetStarted"
+        android:layout_width="247dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tvTitle"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="36dp"
+        android:layout_marginBottom="40dp"
+        android:backgroundTint="#FFFFFF"
+        android:elevation="6dp"
+        android:fontFamily="@font/poppins_medium"
+        android:paddingStart="24dp"
+        android:paddingTop="12dp"
+        android:paddingEnd="20dp"
+        android:paddingBottom="12dp"
+        android:text="Get Started"
+        android:textColor="#6A1B9A"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+</RelativeLayout>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient"
+    android:fitsSystemWindows="true"
+    tools:context=".makanan.MakananFragment">
+
+    <!-- Judul Halaman -->
+    <TextView
+        android:id="@+id/tv_title_makanan"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Menu Makanan"
+        android:textColor="@android:color/white"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:fontFamily="@font/poppins_medium"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp"/>
+
+    <!-- Kolom Pencarian -->
+    <EditText
+        android:id="@+id/et_search_menu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_title_makanan"
+        android:layout_margin="16dp"
+        android:hint="Cari makanan favoritmu..."
+        android:textColorHint="#E0E0E0"
+        android:textColor="@android:color/white"
+        android:background="@drawable/search_bar_background"
+        android:padding="12dp"
+        android:drawableStart="@drawable/baseline_search_24"
+        android:drawableTint="#E0E0E0"
+        android:drawablePadding="12dp"
+        android:inputType="text" />
+
+    <!-- Daftar Menu Makanan -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_makanan_list"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/et_search_menu"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp"
+        tools:listitem="@layout/item_menu_list" />
+
+</RelativeLayout>

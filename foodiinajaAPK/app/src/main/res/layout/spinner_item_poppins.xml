@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    File layout ini mendefinisikan tampilan untuk satu item di dalam Spinner.
+    Ini digunakan baik untuk item yang terpilih maupun untuk item di dalam daftar dropdown.
+-->
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/spinnerText"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="10dp"
+    android:textSize="15sp"
+    android:background="#FFFFFF"
+    android:textColor="#000000"
+    android:fontFamily="@font/poppins_medium" />

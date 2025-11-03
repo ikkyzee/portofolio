@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    CardView adalah layout utama yang memberikan tampilan seperti kartu
+    dengan sudut membulat dan efek bayangan. Ini digunakan untuk setiap item
+    dalam daftar vertikal di halaman Makanan, Minuman, dan Informasi.
+-->
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="4dp">
+
+    <!--
+        RelativeLayout digunakan untuk menempatkan elemen secara fleksibel,
+        dalam kasus ini, menempatkan gambar di kiri dan blok teks di kanannya.
+    -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp">
+
+        <!-- ImageView untuk menampilkan gambar dari item menu. -->
+        <ImageView
+            android:id="@+id/img_menu_item"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_centerVertical="true"
+            android:scaleType="centerCrop"
+            tools:src="@drawable/mieayam" />
+
+        <!--
+            LinearLayout vertikal untuk menampung nama menu dan ringkasannya
+            agar tersusun dari atas ke bawah.
+        -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_toEndOf="@id/img_menu_item"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="16dp"
+            android:orientation="vertical">
+
+            <!-- TextView untuk menampilkan nama menu. -->
+            <TextView
+                android:id="@+id/tv_menu_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/black"
+                tools:text="Mie Ayam Spesial" />
+
+            <!-- TextView untuk menampilkan ringkasan singkat dari menu. -->
+            <TextView
+                android:id="@+id/tv_menu_summary"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="14sp"
+                android:textColor="#616161"
+                android:layout_marginTop="4dp"
+                android:maxLines="2"
+                android:ellipsize="end"
+                tools:text="Mie kenyal dengan topping ayam kecap gurih." />
+        </LinearLayout>
+
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>

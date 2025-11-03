@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ConstraintLayout digunakan sebagai layout utama. Layout ini sangat fleksibel
+    dan direkomendasikan untuk membuat UI yang kompleks dan responsif.
+    fitsSystemWindows="true" memastikan layout tidak tumpang tindih dengan status bar.
+-->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient"
+    android:fitsSystemWindows="true"
+    tools:context=".minuman.MinumanFragment">
+
+    <!-- TextView untuk menampilkan judul halaman "Menu Minuman". -->
+    <TextView
+        android:id="@+id/tv_title_minuman"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:fontFamily="@font/poppins_medium"
+        android:text="Menu Minuman"
+        android:textColor="@android:color/white"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- EditText untuk kolom pencarian, memungkinkan pengguna memfilter daftar minuman. -->
+    <EditText
+        android:id="@+id/et_search_menu"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:background="@drawable/search_bar_background"
+        android:drawableStart="@drawable/baseline_search_24"
+        android:drawablePadding="12dp"
+        android:drawableTint="#E0E0E0"
+        android:hint="Cari minuman segar..."
+        android:inputType="text"
+        android:padding="12dp"
+        android:textColor="@android:color/white"
+        android:textColorHint="#E0E0E0"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_title_minuman" />
+
+    <!--
+        RecyclerView untuk menampilkan daftar menu minuman secara efisien.
+        Layout ini akan mengisi sisa ruang yang tersedia di bawah kolom pencarian.
+    -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_minuman_list"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/et_search_menu"
+        tools:listitem="@layout/item_menu_list" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

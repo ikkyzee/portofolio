@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ScrollView digunakan sebagai layout utama agar konten bisa di-scroll jika tidak muat di layar kecil. -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient"
+    android:fitsSystemWindows="true"
+    tools:context=".beranda.BerandaFragment">
+
+    <!-- LinearLayout vertikal untuk menampung semua elemen dari atas ke bawah. -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="16dp">
+
+        <!-- Header: Bagian atas layar yang berisi tombol profil, kolom pencarian, dan tombol logout. -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/transparent"
+            android:padding="16dp"
+            android:gravity="center_vertical">
+
+            <!-- Tombol untuk menuju halaman profil pengguna. -->
+            <ImageButton
+                android:id="@+id/btn_user_profile"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="User Profile"
+                android:src="@drawable/baseline_person_24"
+                app:tint="@android:color/white" />
+
+            <!-- Teks sapaan untuk pengguna, awalnya disembunyikan (visibility="gone"). -->
+            <TextView
+                android:id="@+id/tv_sapaan"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Hai, Pengguna"
+                android:textColor="@android:color/white"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="8dp"
+                android:visibility="gone" />
+
+            <!-- Kolom input teks untuk fungsi pencarian menu. -->
+            <EditText
+                android:id="@+id/et_search"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp"
+                android:hint="Cari di Fodiin Aja.."
+                android:textColorHint="#E0E0E0"
+                android:textColor="@android:color/white"
+                android:background="@drawable/search_bar_background"
+                android:padding="12dp"
+                android:drawableStart="@drawable/baseline_search_24"
+                android:drawableTint="#E0E0E0"
+                android:drawablePadding="12dp"
+                android:inputType="text" />
+
+            <!-- Tombol untuk fungsi logout dari aplikasi. -->
+            <ImageButton
+                android:id="@+id/btn_logout"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/baseline_logout_24"
+                app:tint="@android:color/white"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Logout" />
+
+        </LinearLayout>
+
+        <!-- Judul untuk bagian rekomendasi makanan. -->
+        <TextView
+            android:id="@+id/tv_makanan_favorit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp"
+            android:text="Makanan Favorit"
+            android:textColor="@android:color/white"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <!-- RecyclerView untuk menampilkan daftar makanan favorit yang bisa digulir secara horizontal. -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_makanan_favorit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:clipToPadding="false"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+            tools:listitem="@layout/item_rekomendasi_card"/>
+
+        <!-- Judul untuk bagian rekomendasi minuman. -->
+        <TextView
+            android:id="@+id/tv_minuman_favorit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="8dp"
+            android:text="Minuman Favorit"
+            android:textColor="@android:color/white"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <!-- RecyclerView untuk menampilkan daftar minuman favorit yang bisa digulir secara horizontal. -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_minuman_favorit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:clipToPadding="false"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+            tools:listitem="@layout/item_rekomendasi_card"/>
+
+    </LinearLayout>
+</ScrollView>
